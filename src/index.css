@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #f4f2f0;
+  color: #171e1d;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+.font-serif {
+  font-family: "Roboto Serif", Georgia, serif;
+}
+
+/* Subtle scrollbar in the dark right pane */
+.uw-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.uw-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+/* Small "blue shimmer" cue used when right-pane receives an update */
+@keyframes leftEdgeShimmer {
+  0% {
+    box-shadow: inset 4px 0 0 0 rgba(36, 104, 199, 0);
+  }
+  20% {
+    box-shadow: inset 4px 0 0 0 rgba(36, 104, 199, 1);
+  }
+  100% {
+    box-shadow: inset 4px 0 0 0 rgba(36, 104, 199, 0);
+  }
+}
+.shimmer-left {
+  animation: leftEdgeShimmer 200ms ease-out;
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.*.timestamp-*.mjs
+vite.config.d.ts
+tailwind.config.d.ts
